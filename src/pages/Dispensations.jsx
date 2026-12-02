@@ -17,8 +17,6 @@ export default function Dispensations() {
   const [statusFilter, setStatusFilter] = useState('');
   const [selectedItem, setSelectedItem] = useState(null);
   const [reviewModal, setReviewModal] = useState(false);
-  const [templateModal, setTemplateModal] = useState(false);
-  const [activeTemplate, setActiveTemplate] = useState(null);
   const [pagination, setPagination] = useState({ page: 1, limit: 20, total: 0 });
 
   const loadDispensations = async () => {
@@ -40,17 +38,9 @@ export default function Dispensations() {
     }
   };
 
-  const loadActiveTemplate = async () => {
-    try {
-      const res = await apiGet('/dispensations/template/active');
-      setActiveTemplate(res.data || res || null);
-    } catch (err) {
-    }
-  };
 
   useEffect(() => {
     loadDispensations();
-    loadActiveTemplate();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [statusFilter, pagination.page]);
 
@@ -65,19 +55,6 @@ export default function Dispensations() {
     }
   };
 
-  const handleTemplateUpload = async (file) => {
-    const formData = new FormData();
-    formData.append('template', file);
-
-    try {
-      await apiRequest('/dispensations/template/upload', { method: 'POST', body: formData });
-      setTemplateModal(false);
-      loadActiveTemplate();
-      alert('Template berhasil diupload');
-    } catch (err) {
-      alert('Gagal mengupload template: ' + (err?.message || 'Unknown error'));
-    }
-  };
 
   const filteredData = useMemo(() => {
     if (!search) return dispensations;
@@ -91,17 +68,13 @@ export default function Dispensations() {
   };
 
   return (
-    <div className="px-4 md:px-6 lg:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
         <div>
           <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Kelola Dispensasi</h1>
           <p className="text-sm text-neutral-600 mt-1">Review dan kelola pengajuan dispensasi anggota</p>
         </div>
         <div className="flex items-center gap-2">
-          <button onClick={() => setTemplateModal(true)} className="flex items-center gap-2 px-4 py-2 border border-neutral-200 rounded-lg text-sm font-medium hover:bg-neutral-50 transition">
-            <Upload className="w-4 h-4" />
-            Template
-          </button>
           <button onClick={loadDispensations} disabled={loading} className="flex items-center gap-2 px-4 py-2 border border-neutral-200 rounded-lg text-sm font-medium hover:bg-neutral-50 transition">
             <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
             Refresh
@@ -207,7 +180,6 @@ export default function Dispensations() {
 
       {reviewModal && selectedItem && <ReviewModal item={selectedItem} onClose={() => setReviewModal(false)} onUpdate={handleStatusUpdate} />}
 
-      {templateModal && <TemplateModal template={activeTemplate} onClose={() => setTemplateModal(false)} onUpload={handleTemplateUpload} />}
     </div>
   );
 }
@@ -307,75 +279,6 @@ function ReviewModal({ item, onClose, onUpdate }) {
           </button>
           <button onClick={handleSubmit} disabled={saving} className="px-4 py-2 bg-primary-600 text-white rounded-lg text-sm font-medium hover:bg-primary-700 disabled:opacity-50 transition">
             {saving ? 'Menyimpan...' : 'Simpan'}
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function TemplateModal({ template, onClose, onUpload }) {
-  const [uploading, setUploading] = useState(false);
-
-  const handleFileChange = async (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-
-    setUploading(true);
-    try {
-      await onUpload(file);
-    } finally {
-      setUploading(false);
-    }
-  };
-
-  return (
-    <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-      <div className="bg-white rounded-xl w-full max-w-md">
-        <div className="p-5 border-b border-neutral-200">
-          <h3 className="text-lg font-semibold text-neutral-900">Template Dispensasi</h3>
-        </div>
-
-        <div className="p-5 space-y-4">
-          {template ? (
-            <div className="p-4 bg-green-50 border border-green-200 rounded-lg">
-              <div className="flex items-start gap-3">
-                <CheckCircle className="w-5 h-5 text-green-600 mt-0.5" />
-                <div>
-                  <p className="font-medium text-green-800">Template Aktif</p>
-                  <p className="text-sm text-green-700 mt-1">{template.fileName || 'template-dispensasi.docx'}</p>
-                  <p className="text-xs text-green-600 mt-1">Diupload: {new Date(template.uploadedAt).toLocaleDateString('id-ID')}</p>
-                </div>
-              </div>
-            </div>
-          ) : (
-            <div className="p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
-              <div className="flex items-start gap-3">
-                <AlertTriangle className="w-5 h-5 text-yellow-600 mt-0.5" />
-                <div>
-                  <p className="font-medium text-yellow-800">Belum Ada Template</p>
-                  <p className="text-sm text-yellow-700 mt-1">Upload template Word (.docx) untuk generate surat dispensasi</p>
-                </div>
-              </div>
-            </div>
-          )}
-
-          <div>
-            <label className="block text-sm font-medium text-neutral-700 mb-1.5">Upload Template Baru</label>
-            <input
-              type="file"
-              accept=".doc,.docx"
-              onChange={handleFileChange}
-              disabled={uploading}
-              className="w-full text-sm file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-primary-50 file:text-primary-700 file:font-medium"
-            />
-            <p className="text-xs text-neutral-500 mt-1">Format: .doc atau .docx (maks 10MB)</p>
-          </div>
-        </div>
-
-        <div className="p-5 border-t border-neutral-200 flex justify-end">
-          <button onClick={onClose} disabled={uploading} className="px-4 py-2 border border-neutral-200 rounded-lg text-sm font-medium hover:bg-neutral-50 transition">
-            Tutup
           </button>
         </div>
       </div>
