@@ -127,13 +127,13 @@ export default function ScholarshipDocuments() {
   };
 
   return (
-    <div className="px-6 md:px-10 py-6 max-w-7xl">
-      <Link to="/beasiswa" className="inline-flex items-center gap-1 text-sm text-neutral-600 hover:underline mb-2">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 max-w-7xl">
+      <Link to="/beasiswa" className="inline-flex items-center gap-1 text-sm text-neutral-600 hover:underline mb-4">
         <ArrowLeft className="h-4 w-4" />
         Kembali ke Daftar Pendaftar
       </Link>
 
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Kelola Berkas Beasiswa</h1>
           <p className="text-sm text-neutral-500 mt-1">Atur dokumen yang harus diunggah oleh pendaftar beasiswa. Perubahan akan berlaku untuk pendaftaran berikutnya.</p>
@@ -217,7 +217,7 @@ export default function ScholarshipDocuments() {
                       )}
                     </div>
 
-                    <button type="button" onClick={() => removeDoc(idx)} className="mt-2 rounded-md p-1.5 text-neutral-400 hover:bg-red-50 hover:text-red-500 transition-colors" title="Hapus dokumen">
+                    <button type="button" onClick={() => removeDoc(idx)} className="mt-2 rounded-md p-1.5 text-neutral-400 hover:bg-red-50 hover:text-red-700 transition-colors" title="Hapus dokumen">
                       <Trash2 className="h-4 w-4" />
                     </button>
                   </div>
@@ -228,7 +228,7 @@ export default function ScholarshipDocuments() {
             <button
               type="button"
               onClick={addDoc}
-              className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl border-2 border-dashed border-neutral-300 px-4 py-3 text-sm font-medium text-neutral-600 transition hover:border-neutral-400 hover:bg-neutral-50"
+              className="mt-4 flex w-full items-center justify-center gap-2 rounded-lg border-2 border-dashed border-neutral-300 px-4 py-3 text-sm font-medium text-neutral-600 transition hover:border-neutral-400 hover:bg-neutral-50"
             >
               <Plus className="h-4 w-4" />
               Tambah Dokumen
@@ -279,7 +279,7 @@ export default function ScholarshipDocuments() {
                       <span className={`flex-shrink-0 rounded-md border px-2 py-0.5 text-xs font-medium ${doc.kind === 'url' ? 'border-blue-200 bg-blue-50 text-blue-700' : 'border-neutral-200 bg-neutral-50 text-neutral-600'}`}>
                         {doc.kind === 'url' ? 'Link' : 'File'}
                       </span>
-                      {doc.downloadLink && <span className="flex-shrink-0 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-700">+ Unduh</span>}
+                      {doc.downloadLink && <span className="flex-shrink-0 rounded-lg border border-amber-200 bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-700">+ Unduh</span>}
                     </div>
                   </div>
                 ))}

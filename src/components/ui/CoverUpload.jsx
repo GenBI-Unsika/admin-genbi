@@ -156,7 +156,7 @@ export default function CoverUpload({ label = 'Cover', value, onChange, classNam
                                         e.stopPropagation();
                                         onChange?.(null);
                                     }}
-                                    className="px-3 py-2 bg-red-500 text-white rounded-lg text-sm font-medium hover:bg-red-600"
+                                    className="px-3 py-2 bg-red-600 text-white rounded-lg text-sm font-medium hover:bg-red-700"
                                 >
                                     Hapus
                                 </button>

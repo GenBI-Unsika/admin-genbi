@@ -231,7 +231,7 @@ export default function Profile() {
   return (
     <div className="max-w-4xl mx-auto pb-10">
       <div className="mb-6">
-        <h1 className="text-xl font-semibold text-neutral-900">Profil Saya</h1>
+        <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Profil Saya</h1>
         <p className="mt-1 text-sm text-neutral-500">Atur data diri dan foto profil Anda di sini.</p>
       </div>
 

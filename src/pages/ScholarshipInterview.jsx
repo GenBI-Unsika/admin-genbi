@@ -161,7 +161,7 @@ export default function ScholarshipInterview() {
   };
 
   return (
-    <div className="px-6 md:px-10 py-6 space-y-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 space-y-6">
       <div>
         <div className="flex items-center justify-between mb-2">
           <h2 className="text-2xl font-bold text-neutral-900">Seleksi Wawancara</h2>
@@ -293,7 +293,7 @@ export default function ScholarshipInterview() {
                                 onClick={() => openDecisionModal('approve', row)}
                                 disabled={isLolos}
                                 className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium transition ${
-                                  isLolos ? 'cursor-not-allowed border border-green-100 bg-green-50 text-green-600' : 'border border-green-600/20 bg-green-600 text-white hover:bg-green-700'
+                                  isLolos ? 'cursor-not-allowed border border-green-100 bg-green-50 text-green-700' : 'border border-green-600/20 bg-green-700 text-white hover:bg-green-800'
                                 }`}
                                 title="Lolos Wawancara"
                               >
@@ -304,7 +304,7 @@ export default function ScholarshipInterview() {
                                 onClick={() => openDecisionModal('reject', row)}
                                 disabled={isDitolak}
                                 className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-medium transition ${
-                                  isDitolak ? 'cursor-not-allowed border border-red-100 bg-red-50 text-red-600' : 'border border-red-600/20 bg-red-600 text-white hover:bg-red-700'
+                                  isDitolak ? 'cursor-not-allowed border border-red-100 bg-red-50 text-red-700' : 'border border-red-600/20 bg-red-600 text-white hover:bg-red-700'
                                 }`}
                                 title="Tidak Lolos Wawancara"
                               >

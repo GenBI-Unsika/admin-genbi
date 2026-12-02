@@ -8,10 +8,10 @@ export default function MasterData() {
   const [activeTab, setActiveTab] = useState('faculties');
 
   return (
-    <div className="p-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-gray-800">Master Data Management</h1>
-        <p className="text-gray-600">Kelola data referensi sistem (Fakultas, Prodi, Role)</p>
+        <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Master Data Management</h1>
+        <p className="text-sm text-neutral-600 mt-1">Kelola data referensi sistem (Fakultas, Prodi, Role)</p>
       </div>
 
       <div className="border-b border-gray-200 mb-6">
@@ -37,7 +37,7 @@ export default function MasterData() {
         </nav>
       </div>
 
-      <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6">
+      <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
         {activeTab === 'faculties' && <FacultiesTab />}
         {activeTab === 'study-programs' && <StudyProgramsTab />}
         {activeTab === 'roles' && <RolesTab />}
@@ -202,7 +202,7 @@ function FacultiesTab() {
                 <div className="bg-gray-50 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
                   <button
                     type="submit"
-                    className="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
+                    className="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
                   >
                     Simpan
                   </button>
@@ -409,7 +409,7 @@ function StudyProgramsTab() {
                 <div className="bg-gray-50 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
                   <button
                     type="submit"
-                    className="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
+                    className="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
                   >
                     Simpan
                   </button>
@@ -589,7 +589,7 @@ function RolesTab() {
                 <div className="bg-gray-50 px-4 py-3 sm:px-6 sm:flex sm:flex-row-reverse">
                   <button
                     type="submit"
-                    className="w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
+                    className="w-full inline-flex justify-center rounded-lg border border-transparent shadow-sm px-4 py-2 bg-indigo-600 text-base font-medium text-white hover:bg-indigo-700 focus:outline-none sm:ml-3 sm:w-auto sm:text-sm"
                   >
                     Simpan
                   </button>

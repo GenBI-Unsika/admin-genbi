@@ -117,7 +117,7 @@ export default function DivisionForm() {
 
   if (loading) {
     return (
-      <div className="px-6 md:px-10 py-6 flex items-center justify-center min-h-[50vh]">
+      <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 flex items-center justify-center min-h-[50vh]">
         <Loader2 className="h-8 w-8 animate-spin text-primary-500" />
         <span className="ml-3 text-neutral-600">Memuat data...</span>
       </div>
@@ -125,7 +125,7 @@ export default function DivisionForm() {
   }
 
   return (
-    <div className="px-6 md:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <nav className="mb-4 flex items-center text-sm text-neutral-600">
         <Link to="/dashboard" className="hover:text-neutral-800 hover:underline">
           Dashboard
@@ -138,7 +138,7 @@ export default function DivisionForm() {
         <span className="text-neutral-900 font-medium">{isEdit ? 'Edit Divisi' : 'Tambah Divisi'}</span>
       </nav>
 
-      <div className="mb-6 flex items-center justify-between gap-3">
+      <div className="mb-6 flex items-center justify-between gap-4">
         <div>
           <h2 className="text-lg md:text-xl font-semibold text-neutral-900">{isEdit ? 'Edit Divisi' : 'Tambah Divisi Baru'}</h2>
           <p className="text-sm text-neutral-600">{isEdit ? 'Perbarui informasi divisi.' : 'Buat divisi baru untuk organisasi.'}</p>

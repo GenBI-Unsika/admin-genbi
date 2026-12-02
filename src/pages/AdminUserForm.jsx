@@ -198,7 +198,7 @@ export default function AdminUserForm({ mode: modeProp }) {
   }
 
   return (
-    <div className="px-6 md:px-10 py-6 mb-10">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 mb-10">
       <nav className="mb-4 flex items-center text-sm text-neutral-600">
         <Link to="/dashboard" className="hover:text-neutral-800 hover:underline">
           Dashboard
@@ -233,7 +233,7 @@ export default function AdminUserForm({ mode: modeProp }) {
                 <label className="mb-1.5 block text-sm font-medium text-neutral-800">Email *</label>
                 <input
                   type="email"
-                  className="w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 disabled:bg-neutral-100 disabled:text-neutral-500"
+                  className="w-full rounded-lg border border-neutral-200 bg-white px-3 py-2 outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-100 disabled:bg-neutral-100 disabled:text-neutral-600"
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
                   required
@@ -509,7 +509,7 @@ export default function AdminUserForm({ mode: modeProp }) {
                     aria-pressed={form.active}
                     onClick={() => setForm({ ...form, active: true })}
                     className={`inline-flex flex-1 items-center justify-center gap-1.5 px-3 py-2 text-sm font-semibold transition
-                            ${form.active ? 'bg-green-600 text-white' : 'bg-white text-neutral-600 hover:bg-neutral-50'}`}
+                            ${form.active ? 'bg-green-700 text-white' : 'bg-white text-neutral-600 hover:bg-neutral-50'}`}
                     title="Aktifkan akun"
                   >
                     <CheckCircle2 className={`h-4 w-4 ${form.active ? 'text-white' : 'text-neutral-500'}`} />

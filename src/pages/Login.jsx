@@ -210,7 +210,7 @@ export default function Login() {
               <div className="w-full border-t border-neutral-200" />
             </div>
             <div className="relative flex justify-center text-xs">
-              <span className="px-3 bg-white text-neutral-400">atau masuk dengan</span>
+              <span className="px-3 bg-white text-neutral-500">atau masuk dengan</span>
             </div>
           </div>
 

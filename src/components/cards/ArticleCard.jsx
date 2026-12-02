@@ -32,7 +32,7 @@ export default function ArticleCard({ title, excerpt, image, description, date, 
         </div>
         {badge && (
           <span
-            className="absolute top-3 right-3 text-xs font-semibold px-2 py-1 rounded-md leading-none shadow-sm"
+            className="absolute top-3 right-3 text-xs font-semibold px-2 py-1 rounded-lg leading-none shadow-sm"
             style={{
               backgroundColor: badgeColor ? `${badgeColor}25` : '#E3EEFC',
               color: badgeColor || '#01319F',

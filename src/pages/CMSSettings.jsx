@@ -755,7 +755,7 @@ export default function CMSSettings() {
   }
 
   return (
-    <div className="px-4 md:px-6 lg:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
         <div>
           <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Kelola Konten Website</h1>
@@ -797,7 +797,7 @@ export default function CMSSettings() {
 
       {activeTab === 'homepage' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center">
                 <Type className="w-4 h-4 text-blue-600" />
@@ -861,7 +861,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-pink-100 flex items-center justify-center">
@@ -909,7 +909,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center">
                 <Type className="w-4 h-4 text-green-600" />
@@ -962,7 +962,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center">
                 <ExternalLink className="w-4 h-4 text-purple-600" />
@@ -1002,7 +1002,7 @@ export default function CMSSettings() {
 
       {activeTab === 'history' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-neutral-100 flex items-center justify-center">
                 <FileText className="w-4 h-4 text-neutral-700" />
@@ -1058,7 +1058,7 @@ export default function CMSSettings() {
 
       {activeTab === 'visi-misi' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-teal-100 flex items-center justify-center">
                 <Layout className="w-4 h-4 text-teal-600" />
@@ -1072,7 +1072,7 @@ export default function CMSSettings() {
             <ImageDropzone value={visionMission.image} onChange={(file) => handleImageUpload(file, 'visionMission', 'image')} onRemove={() => handleImageRemove('visionMission', 'image')} previewClassName="h-48" />
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-indigo-100 flex items-center justify-center">
                 <Eye className="w-4 h-4 text-indigo-600" />
@@ -1092,7 +1092,7 @@ export default function CMSSettings() {
             />
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-amber-100 flex items-center justify-center">
@@ -1190,7 +1190,7 @@ export default function CMSSettings() {
 
       {activeTab === 'scholarship' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center">
                 <GraduationCap className="w-4 h-4 text-blue-600" />
@@ -1258,7 +1258,7 @@ export default function CMSSettings() {
 
       {activeTab === 'faq' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-orange-100 flex items-center justify-center">
@@ -1318,7 +1318,7 @@ export default function CMSSettings() {
 
       {activeTab === 'testimonials' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-teal-100 flex items-center justify-center">
@@ -1404,7 +1404,7 @@ export default function CMSSettings() {
 
       {activeTab === 'footer' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center">
                 <Link2 className="w-4 h-4 text-slate-600" />
@@ -1440,7 +1440,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center">
@@ -1505,7 +1505,7 @@ export default function CMSSettings() {
 
       {activeTab === 'scholarship-page' && (
         <div className="space-y-6">
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-indigo-100 flex items-center justify-center">
                 <FileText className="w-4 h-4 text-indigo-600" />
@@ -1563,7 +1563,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center">
@@ -1615,7 +1615,7 @@ export default function CMSSettings() {
             </div>
           </div>
 
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center">
@@ -1680,7 +1680,7 @@ export default function CMSSettings() {
               </div>
             </div>
           </div>
-          <div className="bg-white rounded-xl border border-neutral-200 p-5 md:p-6">
+          <div className="bg-white rounded-2xl border border-neutral-200 p-5 md:p-6">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-amber-100 flex items-center justify-center">
                 <Palette className="w-4 h-4 text-amber-600" />

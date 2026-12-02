@@ -204,7 +204,7 @@ export default function AdminLayout() {
                     <li key={idx} className="mb-1">
                       <details className="group/details" open={isActiveParent || undefined}>
                         <summary
-                          className={`flex cursor-pointer items-center justify-between rounded-xl border border-transparent px-3 py-2.5 text-sm font-medium transition hover:bg-neutral-50
+                          className={`flex cursor-pointer items-center justify-between rounded-lg border border-transparent px-3 py-2.5 text-sm font-medium transition hover:bg-neutral-50
                           ${isActiveParent ? 'text-primary-700 bg-primary-50/50' : 'text-neutral-700'}
                           ${collapsed ? 'justify-center px-0' : ''}`}
                           title={collapsed ? item.label : ''}
@@ -261,7 +261,7 @@ export default function AdminLayout() {
           <div className="mt-auto px-2 pb-4">
             <button
               type="button"
-              className="flex w-full items-center justify-center gap-2 rounded-xl scale-100 hover:scale-101 bg-red-500 hover:bg-red-600 border border-red-600 px-3 py-2.5 text-sm font-medium text-white transition"
+              className="flex w-full items-center justify-center gap-2 rounded-lg scale-100 hover:scale-101 bg-red-600 hover:bg-red-700 border border-red-700 px-3 py-2.5 text-sm font-medium text-white transition"
               onClick={doLogout}
             >
               <LogoutIcon className="h-4 w-4" />

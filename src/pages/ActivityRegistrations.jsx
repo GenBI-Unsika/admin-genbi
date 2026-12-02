@@ -96,7 +96,7 @@ export default function ActivityRegistrations() {
 
     if (error && registrations.length === 0) {
         return (
-            <div className="px-6 md:px-10 py-6">
+            <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
                 <div className="flex flex-col items-center justify-center min-h-[40vh] gap-4">
                     <p className="text-red-600">{error}</p>
                     <button onClick={fetchRegistrations} className="inline-flex items-center gap-2 rounded-lg bg-primary-500 px-4 py-2 text-sm font-medium text-white hover:bg-primary-600">
@@ -109,7 +109,7 @@ export default function ActivityRegistrations() {
     }
 
     return (
-        <div className="px-6 md:px-10 py-6">
+        <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
             <nav className="mb-4 flex items-center text-sm text-neutral-600">
                 <Link to="/dashboard" className="hover:text-neutral-800 hover:underline">
                     Dashboard
@@ -131,7 +131,7 @@ export default function ActivityRegistrations() {
                 <button
                     onClick={handleExportCSV}
                     disabled={filteredRegistrations.length === 0}
-                    className="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-green-500 px-4 py-2 text-sm font-medium text-white hover:bg-green-600 active:scale-[0.99] shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-green-700 px-4 py-2 text-sm font-medium text-white hover:bg-green-800 active:scale-[0.99] shadow-sm disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                     <Download className="w-4 h-4" />
                     Ekspor CSV
@@ -191,7 +191,7 @@ export default function ActivityRegistrations() {
                                         <td className="px-6 py-4 text-center">
                                             <button
                                                 onClick={() => handleDelete(item.id, item.activityId, item.name)}
-                                                className="inline-flex shrink-0 items-center justify-center rounded-lg border border-red-200 bg-red-50 p-2 text-red-600 hover:bg-red-100 hover:text-red-700"
+                                                className="inline-flex shrink-0 items-center justify-center rounded-lg border border-red-200 bg-red-50 p-2 text-red-700 hover:bg-red-100 hover:text-red-700"
                                                 title="Hapus Pendaftar"
                                             >
                                                 <Trash2 className="h-4 w-4" />

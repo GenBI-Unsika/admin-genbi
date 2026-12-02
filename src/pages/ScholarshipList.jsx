@@ -33,7 +33,7 @@ const AdminBadge = ({ status }) => {
     'Administrasi Ditolak': 'bg-red-50 text-red-700 border-red-200',
   };
   const cls = m[status] || 'bg-neutral-50 text-neutral-700 border-neutral-200';
-  return <span className={`inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium ${cls}`}>{status}</span>;
+  return <span className={`inline-flex items-center rounded-lg border px-2 py-0.5 text-xs font-medium ${cls}`}>{status}</span>;
 };
 
 // Pake SheetJS lgsg dr cloud, biar app gada beban (baca Excel dll)
@@ -606,7 +606,7 @@ export default function ScholarshipList() {
   };
 
   return (
-    <div className="px-6 md:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <div className="rounded-2xl border border-neutral-200 bg-white p-4 md:p-6">
         <div className="mb-5 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3 flex-wrap">
@@ -753,8 +753,8 @@ export default function ScholarshipList() {
                           type="button"
                           onClick={() => openDecisionModal('approve', row)}
                           disabled={isAccepted}
-                          className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition
-                            ${isAccepted ? 'cursor-not-allowed border border-green-100 bg-green-50 text-green-500' : 'border border-green-600/20 bg-green-600 text-white hover:bg-green-700'}`}
+                          className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition
+                            ${isAccepted ? 'cursor-not-allowed border border-green-100 bg-green-50 text-green-700' : 'border border-green-600/20 bg-green-700 text-white hover:bg-green-800'}`}
                           title="Terima → Lolos Administrasi"
                         >
                           <CheckCircle2 className="h-4 w-4" />
@@ -765,8 +765,8 @@ export default function ScholarshipList() {
                           type="button"
                           onClick={() => openDecisionModal('reject', row)}
                           disabled={isRejected}
-                          className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition
-                            ${isRejected ? 'cursor-not-allowed border border-red-100 bg-red-50 text-red-500' : 'border border-red-600/20 bg-red-600 text-white hover:bg-red-700'}`}
+                          className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition
+                            ${isRejected ? 'cursor-not-allowed border border-red-100 bg-red-50 text-red-700' : 'border border-red-600/20 bg-red-600 text-white hover:bg-red-700'}`}
                           title="Tolak → Administrasi Ditolak"
                         >
                           <XCircle className="h-4 w-4" />

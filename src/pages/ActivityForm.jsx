@@ -237,7 +237,7 @@ export default function ActivityForm({ mode: modeProp }) {
   }
 
   return (
-    <div className="px-6 md:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <nav className="mb-4 flex items-center text-sm text-neutral-600">
         <Link to="/dashboard" className="hover:text-neutral-800 hover:underline">
           Dashboard
@@ -293,7 +293,7 @@ export default function ActivityForm({ mode: modeProp }) {
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="mt-6 rounded-xl border border-neutral-200 bg-white p-4 md:p-6">
+      <form onSubmit={handleSubmit} className="mt-6 rounded-2xl border border-neutral-200 bg-white p-4 md:p-6">
         {!form.category && (
           <div className="mb-6 p-4 bg-yellow-50 border border-yellow-300 rounded-lg flex items-start gap-3">
             <AlertTriangle className="w-5 h-5 text-yellow-600 flex-shrink-0 mt-0.5" />
@@ -465,7 +465,7 @@ export default function ActivityForm({ mode: modeProp }) {
                         <button
                           type="button"
                           onClick={() => removePhoto(i)}
-                          className="absolute -top-2 -right-2 w-6 h-6 bg-red-500 text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg"
+                          className="absolute -top-2 -right-2 w-6 h-6 bg-red-600 text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-lg"
                         >
                           <X className="w-4 h-4" />
                         </button>

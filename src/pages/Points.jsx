@@ -101,7 +101,7 @@ export default function Points() {
   }, [leaderboard]);
 
   return (
-    <div className="px-4 md:px-6 lg:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
         <div>
           <h1 className="text-xl md:text-2xl font-semibold text-neutral-900">Kelola Poin Kegiatan</h1>

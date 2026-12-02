@@ -165,7 +165,7 @@ export default function TeamForm() {
 
   if (error && isEdit) {
     return (
-      <div className="px-6 md:px-10 py-6 text-center">
+      <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 text-center">
         <p className="text-red-500 mb-4">{error}</p>
         <Link to="/anggota" className="text-primary-600 hover:underline">
           Kembali ke daftar anggota
@@ -175,7 +175,7 @@ export default function TeamForm() {
   }
 
   return (
-    <div className="px-6 md:px-10 py-6 max-w-4xl">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4 max-w-4xl">
       <nav className="mb-4 flex items-center text-sm text-neutral-600">
         <Link to="/dashboard" className="hover:text-neutral-800 hover:underline">
           Dashboard
@@ -199,7 +199,7 @@ export default function TeamForm() {
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-6">
-        <div className="bg-white rounded-xl border border-neutral-200 p-6">
+        <div className="bg-white rounded-2xl border border-neutral-200 p-6">
           <h3 className="text-sm font-semibold text-neutral-700 mb-4 flex items-center gap-2">
             <LinkIcon className="w-4 h-4" />
             Hubungkan Akun User
@@ -232,7 +232,7 @@ export default function TeamForm() {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-neutral-200 p-6">
+        <div className="bg-white rounded-2xl border border-neutral-200 p-6">
           <h3 className="text-sm font-semibold text-neutral-700 mb-4 flex items-center gap-2">
             <User className="w-4 h-4" />
             Informasi Dasar
@@ -316,7 +316,7 @@ export default function TeamForm() {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-neutral-200 p-6">
+        <div className="bg-white rounded-2xl border border-neutral-200 p-6">
           <h3 className="text-sm font-semibold text-neutral-700 mb-4 flex items-center gap-2">
             <GraduationCap className="w-4 h-4" />
             Informasi Akademik
@@ -355,7 +355,7 @@ export default function TeamForm() {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-neutral-200 p-6">
+        <div className="bg-white rounded-2xl border border-neutral-200 p-6">
           <h3 className="text-sm font-semibold text-neutral-700 mb-4 flex items-center gap-2">
             <Phone className="w-4 h-4" />
             Kontak
@@ -393,7 +393,7 @@ export default function TeamForm() {
           </div>
         </div>
 
-        <div className="bg-white rounded-xl border border-neutral-200 p-6">
+        <div className="bg-white rounded-2xl border border-neutral-200 p-6">
           <div className="flex items-center gap-3">
             <input type="checkbox" id="isActive" checked={form.isActive} onChange={(e) => handleChange('isActive', e.target.checked)} className="w-4 h-4 rounded border-neutral-300 text-primary-600 focus:ring-primary-500" />
             <label htmlFor="isActive" className="text-sm font-medium text-neutral-700">

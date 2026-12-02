@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, FileText, Layers, X, Loader2, ArrowRight } from 'lucide-react';
+import { Search, FileText, Layers, X, Loader2, ArrowRight, Newspaper } from 'lucide-react';
 import { CalendarIcon, ProfileIcon, ArticleIcon, ActivityIcon, DivisionIcon, MembersIcon } from './icons/CustomIcons';
 
 const SEARCH_CATEGORIES = [
@@ -127,7 +127,7 @@ export default function GlobalSearch({ className = '' }) {
               <X className="w-4 h-4 text-neutral-400" />
             </button>
           )}
-          <kbd className="hidden sm:flex items-center gap-0.5 px-1.5 py-0.5 text-xs text-neutral-400 bg-neutral-100 rounded border border-neutral-200">
+          <kbd className="hidden sm:flex items-center gap-0.5 px-1.5 py-0.5 text-xs text-neutral-600 bg-neutral-100 rounded border border-neutral-200">
             <span className="text-[10px]">⌘</span>K
           </kbd>
         </div>
@@ -159,7 +159,7 @@ export default function GlobalSearch({ className = '' }) {
               <div className="py-2">
                 {results.map((result) => (
                   <button key={result.id} type="button" onClick={() => handleResultClick(result)} className="w-full flex items-center gap-3 px-4 py-3 hover:bg-neutral-50 transition-colors text-left group">
-                    <div className="w-8 h-8 rounded-lg bg-neutral-100 flex items-center justify-center text-neutral-500 group-hover:bg-primary-100 group-hover:text-primary-600 transition-colors">{getResultIcon(result.type)}</div>
+                    <div className="w-8 h-8 rounded-lg bg-neutral-100 flex items-center justify-center text-neutral-600 group-hover:bg-primary-100 group-hover:text-primary-600 transition-colors">{getResultIcon(result.type)}</div>
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-neutral-800 truncate">{result.title}</p>
                       <p className="text-xs text-neutral-500">{result.subtitle}</p>

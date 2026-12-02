@@ -112,7 +112,7 @@ export default function Articles() {
 
   if (error && articles.length === 0) {
     return (
-      <div className="px-6 md:px-10 py-6">
+      <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
         <div className="flex flex-col items-center justify-center min-h-[40vh] gap-4">
           <p className="text-red-600">{error}</p>
           <button onClick={fetchArticles} className="inline-flex items-center gap-2 rounded-lg bg-primary-500 px-4 py-2 text-sm font-medium text-white hover:bg-primary-600">
@@ -125,8 +125,8 @@ export default function Articles() {
   }
 
   return (
-    <div className="px-6 md:px-10 py-6">
-      <div className="mb-6 flex items-center justify-between gap-3">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
+      <div className="mb-6 flex items-center justify-between gap-4">
         <div>
           <h2 className="text-lg md:text-xl font-semibold text-neutral-900">Artikel</h2>
           <p className="text-sm text-neutral-600">Kelola artikel & publikasi website.</p>

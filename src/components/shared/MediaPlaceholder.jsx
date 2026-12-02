@@ -22,7 +22,7 @@ const MediaPlaceholder = ({
   const Icon = icon === 'camera' ? Camera : icon === 'image' ? ImageIcon : FrameIcon;
 
   return (
-    <div className={['relative overflow-hidden bg-gray-100 text-gray-500', aspect, className].join(' ')} aria-label={label || 'Tidak ada gambar'}>
+    <div className={['relative overflow-hidden bg-gray-100 text-gray-600', aspect, className].join(' ')} aria-label={label || 'Tidak ada gambar'}>
       <div className="absolute inset-0 flex flex-col items-center justify-center">
         <Icon className="w-6 h-6" />
         {label ? <span className="mt-2 text-xs font-medium text-gray-600">{label}</span> : null}

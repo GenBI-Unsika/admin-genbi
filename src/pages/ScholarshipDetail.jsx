@@ -43,7 +43,7 @@ const Badge = ({ children, intent = 'neutral' }) => {
     danger: 'border-red-200 bg-red-50 text-red-700',
     warn: 'border-amber-200 bg-amber-50 text-amber-700',
   }[intent];
-  return <span className={`inline-flex items-center rounded-md border px-2 py-0.5 text-xs font-medium ${styles}`}>{children}</span>;
+  return <span className={`inline-flex items-center rounded-lg border px-2 py-0.5 text-xs font-medium ${styles}`}>{children}</span>;
 };
 
 export default function ScholarshipDetail() {
@@ -183,7 +183,7 @@ export default function ScholarshipDetail() {
   const interviewIntent = d?.interviewLabel === 'Lolos Wawancara' ? 'success' : d?.interviewLabel === 'Tidak Lolos Wawancara' ? 'danger' : d?.interviewLabel === 'Dijadwalkan' ? 'neutral' : 'warn';
 
   return (
-    <div className="px-6 md:px-10 py-6">
+    <div className="px-2 md:px-4 lg:px-6 py-2 md:py-4">
       <Link to="/beasiswa" className="text-sm text-neutral-600 hover:underline">
         ← Kembali
       </Link>
